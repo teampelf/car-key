@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login complete</title></head>
+<body style="font-family:system-ui;max-width:560px;margin:40px auto;padding:0 16px">
+<h2>Login received</h2><p>Copy this whole page address from your browser's address bar and paste it back into your Grok Bot chat.</p>
+<p id="s" style="color:#666"></p>
+<script>var p=new URLSearchParams(location.search);document.getElementById('s').textContent=p.get('code')?'An authorization code is in the address bar.':(p.get('error')?'Error: '+p.get('error'):'');</script>
+</body></html>
